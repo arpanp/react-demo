@@ -1,12 +1,14 @@
-import type { CSSProperties } from 'react';
+import { Component, type CSSProperties } from 'react';
 
-function HelloWorld() {
-  return (
-    <div style={styles.container}>
-      <h1 style={styles.heading}>Hello, World!</h1>
-      <p style={styles.subtext}>A React + TypeScript app is running.</p>
-    </div>
-  );
+class HelloWorld extends Component {
+  render() {
+    return (
+      <div style={styles.container}>
+        <h1 style={styles.heading}>Hello, World!</h1>
+        <p style={styles.subtext}>A React + TypeScript app is running.</p>
+      </div>
+    );
+  }
 }
 
 const styles: Record<string, CSSProperties> = {
