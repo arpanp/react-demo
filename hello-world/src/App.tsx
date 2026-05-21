@@ -1,13 +1,15 @@
+import type { CSSProperties } from 'react';
+
 function HelloWorld() {
   return (
     <div style={styles.container}>
       <h1 style={styles.heading}>Hello, World!</h1>
-      <p style={styles.subtext}>A React app is running.</p>
+      <p style={styles.subtext}>A React + TypeScript app is running.</p>
     </div>
   );
 }
 
-const styles = {
+const styles: Record<string, CSSProperties> = {
   container: {
     display: 'flex',
     flexDirection: 'column',
